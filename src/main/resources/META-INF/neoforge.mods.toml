@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="create_souls_mechanisms"
+version="0.1.5-beta1"
+displayName="Create: Souls Mechanisms"
+authors="Axira、蜃、zoblexcv"
+logoFile="create_souls_mechanisms.png"
+description='''Persistent soul mechanisms powered by Create contraptions.'''
+[[dependencies.create_souls_mechanisms]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.219,21.2)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.create_souls_mechanisms]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.create_souls_mechanisms]]
+modId="create"
+type="required"
+versionRange="[6.0.10,6.1.0)"
+ordering="AFTER"
+side="BOTH"

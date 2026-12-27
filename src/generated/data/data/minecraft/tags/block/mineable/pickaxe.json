@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "create_souls_mechanisms:soul_lever",
+    "create_souls_mechanisms:soul_lever_ground",
+    "create_souls_mechanisms:soul_elevator_plate"
+  ]
+}
