@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "M": {
+      "item": "minecraft:iron_bars"
+    }
+  },
+  "pattern": [
+    "MM",
+    "MA"
+  ],
+  "result": {
+    "count": 1,
+    "id": "create_souls_mechanisms:park_iron_gate_small"
+  }
+}
